@@ -1,0 +1,22 @@
+{
+  "name": "monitoreo-broker",
+  "version": "1.0.0",
+  "description": "servicio de monitoreo de broker mqtt",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "prisma:generate": "npx prisma generate",
+    "prisma:migrate": "npx prisma migrate dev",
+    "prisma:db:create": "npx prisma db push",
+    "prisma:studio": "npx prisma studio"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^7.0.0",
+    "mqtt": "^5.14.1"
+  },
+  "devDependencies": {
+    "prisma": "^7.0.0"
+  }
+}

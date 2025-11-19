@@ -1,0 +1,6 @@
+-- CreateTable
+CREATE TABLE "alerts" (
+    "id" TEXT NOT NULL PRIMARY KEY,
+    "evento" TEXT NOT NULL,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
